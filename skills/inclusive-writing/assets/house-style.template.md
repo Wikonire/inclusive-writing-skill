@@ -120,7 +120,7 @@ Rank the strategies for this organisation:
 
 - [ ] Use the terms in the applicable guide.
 - [ ] Use `person with a disability` by default. `Disabled person` is an identity-first self-designation used by some people. Use it when the person uses it and the language supports it.
-- [ ] Do not use `suffers from`, `afflicted by`, `victim of`, `leidet an`, `soffre di`.
+- [ ] Do not use the suffering frame.
 - [ ] Do not use a diagnosis as an identity.
 - [ ] Do not use a disability as a metaphor.
 - [ ] Do not use an inspiration narrative.
@@ -142,7 +142,7 @@ Rank the strategies for this organisation:
 ## 9. Age, class, and body
 
 - [ ] Do not use age, class, or body as a proxy for competence.
-- [ ] Do not use `the elderly`, `the poor`, `the homeless`, or their equivalents.
+- [ ] Do not use the collective nouns for older people, people in poverty, or people experiencing homelessness.
 - [ ] Do not use `young and dynamic`, `digital native`, `well-groomed`, or `presentable` in job ads.
 - [ ] Do not comment on a person's body.
 - [ ] Do not use a before-and-after story.

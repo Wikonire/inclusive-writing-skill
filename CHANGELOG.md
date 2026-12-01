@@ -15,6 +15,10 @@ The format follows Keep a Changelog. Versions use semantic versioning.
 - Clarify that `trans*` and `inter*` are umbrella terms, not gender markers and not the gender star.
 - Replace explicit slurs and normalised racist labels in the anti-racist and language references with abstract descriptions.
 - Rewrite the anti-racist reference in a public-facing style.
+- Rewrite the anti-ableist reference in a public-facing style.
+- Rewrite the gender and sexuality reference in a public-facing style.
+- Replace explicit ableist and transphobic terms in the language references with abstract descriptions.
+- Mark harmful terms in the evaluation inputs as test fixtures.
 - Make WCAG 2.2 AA the accessibility baseline and note that eCH-0059 V3.0 is based on WCAG 2.1 AA.
 - Split the technical metaphor table into clear cases and judgement calls.
 - Allow one or two options per finding where the choice is real.

@@ -53,7 +53,7 @@ Example: "We must give them a voice." Ask who is speaking and who is being spoke
 
 The text turns a person or group into a diagnosis, a defect, or a case.
 
-Example: "Suffers from", "afflicted by", "victim of", "wheelchair-bound". Describe the person and the situation without turning them into the condition.
+Example: the suffering frame and the confinement metaphor. Describe the person and the situation without turning them into the condition.
 
 ### Criminalisation
 
@@ -99,9 +99,9 @@ Example: "Cultural fit", "native speaker", "socially weak", "people from difficu
 
 ### "Normal" as the default
 
-The text contrasts a group with "normal people" or "regular employees".
+The text contrasts a group with an unmarked default, such as "regular employees" or "people like us".
 
-Example: "Normal people do not need this." Name the group you mean, or question the contrast.
+Example: "The default person does not need this." Name the group you mean, or question the contrast.
 
 ### False balance
 

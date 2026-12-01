@@ -43,13 +43,14 @@ This file does not repeat every term from those references. It focuses on how Ge
 - Prefer active voice and verbs over noun stacks.
 - Explain abbreviations.
 - Use short sentences.
-- Use `Menschen mit Behinderungen`, not `Behinderte`.
+- Use `Menschen mit Behinderungen`, not the noun form.
 - Use `Schwarze Menschen`, not the outdated racial label.
 - Use `asylsuchende Person`, not the stigmatising term for asylum seekers.
 - Use `Sinti und Roma`, not the historical slur for Roma and Sinti.
 - Use `jüdische Menschen` or the noun `Jude`. The antisemitic slur is not used.
 - Use the group's self-designation, for example `Muslim*innen` or `muslimische Menschen`, not the outdated term for Muslims. In official publications and other federal texts intended for the public, the Bundeskanzlei guide does not permit the marker. Name the conflict and use `muslimische Menschen`.
 - Use `Rassismus`, not `Rasse`.
+- Use `hindernisfrei`, not the outdated term for accessible.
 - Use `hindernisfrei`, not `behindertengerecht`.
 - Use `barrierefrei` only if it has been verified.
 
@@ -110,6 +111,7 @@ The self-designation and the scope decide whether a marker is allowed.
 ### Trans* and non-binary
 
 - Use `trans*` as an adjective: `trans* Person`, `trans* Menschen`.
+- Avoid the outdated and pathologising terms unless they are the self-designation.
 - Avoid `transsexuell` unless it is the self-designation.
 - Use `nicht-binär` or `non-binär` as an adjective: `nicht-binäre Person`.
 - Use `inter*` or `intergeschlechtlich` as an adjective.
@@ -122,6 +124,7 @@ The self-designation and the scope decide whether a marker is allowed.
 - Do not switch from `Sie` to `du` without agreement. Follow the house style.
 - Use `Sehr geehrte Damen und Herren` only if the house style requires it. It names two genders only.
 - Do not use `Frau` or `Herr` unless the person uses them.
+- Do not use marital-status titles.
 - Do not use `Mademoiselle`, `Fräulein`, or marital-status titles.
 - In postal addresses, follow the applicable guidance. Swiss federal guidance does not require `Frau` or `Herr`.
 
@@ -191,19 +194,19 @@ For the full scope rule, see `SKILL.md`, section No Misgendering. Do not present
 
 Use the terms from `anti-ableist-language.md`. The most important German rules:
 
-- `Menschen mit Behinderungen`, not `Behinderte`.
+- `Menschen mit Behinderungen`, not the noun form.
 - `Mensch mit Behinderung` in the singular.
 - `Beeinträchtigung` for a functional limitation.
 - `Mensch mit Lernschwierigkeiten` or `Mensch mit intellektueller Behinderung`.
-- `gehörlos`, not `taubstumm`.
-- `Mensch mit Sehbehinderungen`, not `die/der Blinde`.
+- `gehörlos` or `taub`, according to self-designation. Avoid the outdated term for deaf people.
+- `Mensch mit Sehbehinderungen`, not the noun form for a blind person.
 - Use the self-designation, for example `Rollstuhlnutzer*in` or `Person, die einen Rollstuhl benutzt`. In official publications and other federal texts intended for the public, name the conflict with the guide and use the neutral form.
-- `Mensch mit psychischen Behinderungen`, not `geisteskrank`.
-- `Mensch im Autismus-Spektrum`, not `Autismus-Spektrum-Störung` outside medical contexts.
-- `mit Behinderungen`, not `trotz Behinderungen`.
-- `mit Behinderungen leben`, not `an Behinderungen leiden`.
-- `hindernisfrei`, not `behindertengerecht`.
-- `Pflegefall` and `IV-Fall` are objectifying. Use `Mensch mit Pflegebedarf` or `Person, die bei der IV einen Antrag stellt`.
+- `Mensch mit psychischen Behinderungen`, not the mental-health insults.
+- `Mensch im Autismus-Spektrum`, not the deficit frame outside medical contexts.
+- `mit Behinderungen`, not the despite frame.
+- `mit Behinderungen leben`, not the suffering frame.
+- `hindernisfrei`, not the outdated term for accessible.
+- The case language is objectifying. Use `Mensch mit Pflegebedarf` or `Person, die bei der IV einen Antrag stellt`.
 - `Menschen mit Behinderungen sind Expert*innen in eigener Sache` is a phrase used in the disability movement. In official publications and other federal texts intended for the public, name the conflict with the guide and use `Menschen mit Behinderungen sind Fachleute in eigener Sache`.
 
 ## Racism and ethnicity
@@ -278,7 +281,7 @@ Use the rules in `accessibility.md`. German-specific points:
 ### News
 
 - Use the person's current name and pronouns.
-- Avoid `Transfrau` as a default, `ehemaliger Mann`, `geboren als Mann`, and `Geschlechtsumwandlung`.
+- Avoid the noun form for a trans woman as a default, the outdated frames, and the outdated term for transition.
 - Avoid details about bodies or medical history.
 - Name racism as racism.
 - Avoid alarmist migration metaphors.
@@ -307,16 +310,16 @@ Use the rules in `accessibility.md`. German-specific points:
 - Avoid: `Liebe Kolleginnen und Kollegen`. Prefer: `Hallo zusammen` or `Liebes Team`.
 - Avoid: `Der Mitarbeiter muss ...`. Prefer: `Mitarbeitende müssen ...` or `Wer ...`.
 - Avoid: `Der Entwickler`. Prefer: `Die Person, die entwickelt` or `Das Entwicklungsteam`.
-- Avoid: `die/der Behinderte`. Prefer: `Mensch mit Behinderungen`.
-- Avoid: `an den Rollstuhl gefesselt`. Prefer: `nutzt einen Rollstuhl`.
-- Avoid: `taubstumm`. Prefer: `gehörlos`.
+- Avoid: the noun form for a person with a disability. Prefer: `Mensch mit Behinderungen`.
+- Avoid: the confinement metaphor. Prefer: `nutzt einen Rollstuhl`.
+- Avoid: the outdated term for deaf people. Prefer: `gehörlos` or `taub`, according to self-designation.
 - Avoid: the outdated racial label. Prefer: `Schwarze Menschen`.
 - Avoid: the stigmatising term for asylum seekers. Prefer: `asylsuchende Person`.
 - Avoid: the historical slur for Roma and Sinti. Prefer: `Sinti und Roma`.
 - Avoid: `Rasse`. Prefer: `Rassismus`.
-- Avoid: `trotz Behinderung`. Prefer: `mit Behinderung`.
-- Avoid: `normale Menschen`. Prefer: `Menschen ohne Behinderungen`.
-- Avoid: `behindertengerecht`. Prefer: `hindernisfrei`.
+- Avoid: the despite frame. Prefer: `mit Behinderung`.
+- Avoid: the contrast with normal. Prefer: `Menschen ohne Behinderungen`.
+- Avoid: the outdated term for accessible. Prefer: `hindernisfrei`.
 - Avoid: `Sehr geehrte Damen und Herren` in a form. Prefer: `Guten Tag` plus the full name.
 
 ## Sources

@@ -92,14 +92,14 @@ Do not use `they` to avoid a known person's pronoun. Do not use `he` or `she` fo
 - Use `trans*` as an adjective: `trans* person`, `trans* people`.
 - `trans*` is an umbrella term, not a gender marker. The asterisk signals that the term covers trans* women, trans* men, and non-binary trans* people. It is not the gender star.
 - The same logic applies to `inter*` in German. In English, use `intersex`.
-- Avoid `a trans`, `transgendered`, and `transsexual` unless self-designated.
+- Avoid the noun form and the outdated or pathologising terms unless they are the self-designation.
 - Use `non-binary` as an adjective: `non-binary person`, `non-binary people`.
 - Use `intersex` as an adjective.
 - Use `cis` or `cisgender` as an adjective.
 - Use `queer` only as a self-designation or in a reclaimed context.
 - Use `sexual orientation`, not `sexual preference`.
 - Use `gender identity`, `gender expression`, and `sex assigned at birth`.
-- Avoid `biological man`, `biological woman`, `real man`, and `real woman`. They frame a person's gender as less real and can have the effect of invalidating it. Use `man`, `woman`, or the person's self-designation.
+- Avoid the phrases that present a person's gender as less real. Use `man`, `woman`, or the person's self-designation.
 
 ### Forms of address
 
@@ -145,28 +145,28 @@ For the full scope rule, see `SKILL.md`, section No Misgendering. Do not present
 Use the terms from `anti-ableist-language.md`. The most important English rules:
 
 - `people with disabilities` is the default. `Disabled people` is an identity-first self-designation used by some people and groups. Use it when the person or group uses it.
-- Avoid `the disabled`.
-- `wheelchair user` or `person who uses a wheelchair`, not `wheelchair-bound`.
+- Avoid the collective noun.
+- `wheelchair user` or `person who uses a wheelchair`, not the confinement metaphor.
 - `autistic person` is common in identity-first language. `person with autism` is also used.
 - `Deaf` is capitalised for the cultural identity. `deaf` lowercase is the audiological condition.
-- `hard of hearing`, not `hearing impaired`.
-- `blind person` or `person with low vision`, not `visually impaired` as a default.
-- `person with an intellectual disability`, not `retarded` or `mentally handicapped`.
-- `person with a psychosocial disability`, not `mentally ill` as a label.
-- `person who uses substances`, not `addict`.
-- `person experiencing homelessness` or `unhoused person`, not `the homeless`.
-- `incarcerated person`, not `inmate` or `felon` as an identity.
-- `person of short stature` or `little person`, not `midget` or `dwarf`.
+- `hard of hearing`, not the audiological label as a default.
+- `blind person` or `person with low vision`, not the default label.
+- `person with an intellectual disability`, not the outdated terms.
+- `person with a psychosocial disability`, not the label.
+- `person who uses substances`, not the substance-use label.
+- `person experiencing homelessness` or `unhoused person`, not the collective noun.
+- `incarcerated person`, not the incarceration label or the outdated terms.
+- `person of short stature` or `little person`, not the outdated terms.
 - `person with Down syndrome`: avoid the historical slur for people with Down syndrome.
-- `accessible parking` and `accessible bathroom`, not `handicapped parking` or `handicapped bathroom`.
-- `support needs`: describe the actual support needs. Avoid `high functioning` and `low functioning`. `higher support needs` can replace `low functioning` when it is accurate. `lower support needs` or `specific support needs` can replace `high functioning` when it is accurate.
-- `nonverbal` or `nonspeaking`, not `mute` or `dumb`.
-- `visible differences`, not `disfigured` or `deformed`.
-- `warning signs`, not `red flags` for people.
-- Avoid `suffers from`, `afflicted by`, `stricken by`, and `victim of`.
-- Avoid `special needs`, `differently abled`, `handicapable`, and `people of determination`.
-- Avoid `crazy`, `insane`, `psycho`, `blind to`, `deaf to`, `fall on deaf ears`, `lame`, and `dumb` as metaphors.
-- Avoid `I'm so OCD` and `I must have Alzheimer's` as jokes.
+- `accessible parking` and `accessible bathroom`, not the outdated labels.
+- `support needs`: describe the actual support needs. Avoid the functioning labels. `higher support needs` can replace the low-functioning label when it is accurate. `lower support needs` or `specific support needs` can replace the high-functioning label when it is accurate.
+- `nonverbal` or `nonspeaking`, not the outdated terms.
+- `visible differences`, not the terms for visible difference.
+- `warning signs`, not the warning metaphor for people.
+- Avoid the suffering frame.
+- Avoid the euphemisms.
+- Avoid the mental-health insults and the sensory metaphors for ignorance.
+- Avoid the diagnosis jokes.
 - Avoid `normal` as a contrast to people with disabilities.
 
 ## Racism and ethnicity
@@ -250,7 +250,7 @@ Use the rules in `accessibility.md`. English-specific points:
 ### News
 
 - Use the person's current name and pronouns.
-- Avoid `transgendered`, `sex change`, `born a man`, `born a woman`, `biologically male`, and `biologically female`. They are outdated or can have the effect of misgendering. Use the person's self-designation and the relevant facts.
+- Avoid the outdated and misgendering frames. Use the person's self-designation and the relevant facts.
 - Avoid details about bodies or medical history.
 - Name racism as racism.
 - Avoid alarmist migration metaphors.
@@ -281,24 +281,24 @@ Use the rules in `accessibility.md`. English-specific points:
 - Avoid: `fireman`. Prefer: `firefighter`.
 - Avoid: `mankind`. Prefer: `humankind` or `humanity`.
 - Avoid: `manpower`. Prefer: `workforce` or `staff`.
-- Avoid: `a trans`. Prefer: `a trans* person`.
-- Avoid: `transgendered`. Prefer: `trans*`.
+- Avoid: the noun form. Prefer: `a trans* person`.
+- Avoid: the outdated term. Prefer: `trans*`.
 - Avoid: `preferred pronouns`. Prefer: `pronouns`.
-- Avoid: `the disabled`. Prefer: `people with disabilities` or the self-designation.
-- Avoid: `wheelchair-bound`. Prefer: `wheelchair user`.
-- Avoid: `suffers from`. Prefer: `has` or `lives with`.
-- Avoid: `special needs`. Prefer: `specific needs` or `tailored assistance`.
-- Avoid: `differently abled`. Prefer: `people with disabilities` or the self-designation.
-- Avoid: `crazy`. Prefer: `surprising`, `chaotic`, or `unexpected`.
-- Avoid: `blind to`. Prefer: `unaware of` or `ignoring`.
-- Avoid: `fall on deaf ears`. Prefer: `be ignored`.
-- Avoid: `I'm so OCD`. Prefer: `I'm particular about` or `I like things tidy`.
-- Avoid: `high functioning`. Prefer: `specific support needs` or `lower support needs, if accurate`.
-- Avoid: `low functioning`. Prefer: `higher support needs` or the specific support needs.
-- Avoid: `normal people`. Prefer: `people without disabilities`.
-- Avoid: `the homeless`. Prefer: `people experiencing homelessness`.
-- Avoid: `addict`. Prefer: `person who uses substances`.
-- Avoid: `inmate`. Prefer: `incarcerated person`.
+- Avoid: the collective noun. Prefer: `people with disabilities` or the self-designation.
+- Avoid: the confinement metaphor. Prefer: `wheelchair user`.
+- Avoid: the suffering frame. Prefer: `has` or `lives with`.
+- Avoid: the euphemism. Prefer: `specific needs` or `tailored assistance`.
+- Avoid: the euphemism. Prefer: `people with disabilities` or the self-designation.
+- Avoid: the mental-health insult. Prefer: `surprising`, `chaotic`, or `unexpected`.
+- Avoid: the blindness metaphor for ignorance. Prefer: `unaware of` or `ignoring`.
+- Avoid: the deafness metaphor for ignoring. Prefer: `be ignored`.
+- Avoid: the diagnosis joke. Prefer: `I'm particular about` or `I like things tidy`.
+- Avoid: the functioning label. Prefer: `specific support needs` or `lower support needs, if accurate`.
+- Avoid: the functioning label. Prefer: `higher support needs` or the specific support needs.
+- Avoid: the contrast with normal. Prefer: `people without disabilities`.
+- Avoid: the collective noun. Prefer: `people experiencing homelessness`.
+- Avoid: the substance-use label. Prefer: `person who uses substances`.
+- Avoid: the incarceration label. Prefer: `incarcerated person`.
 - Avoid: the criminalising label for undocumented immigrants. Prefer: `undocumented immigrant`.
 - Avoid: `native speaker required`. Prefer: `C2 level required`.
 - Avoid: `cultural fit`. Prefer: specific competencies and working style.

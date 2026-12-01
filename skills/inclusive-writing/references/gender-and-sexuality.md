@@ -19,6 +19,8 @@
 
 This reference covers gender, sexuality, pronouns, forms of address, coming out, and privacy. It applies to all four languages. Use it together with `preferences-and-privacy.md` for the general preference model and with the language files for grammar and agreement.
 
+This reference describes the outdated and pathologising terms instead of repeating them. When a quote makes a term unavoidable, mark it and explain why it appears.
+
 ## Core principles
 
 - Use the person's self-designation for name, pronouns, and gendered forms.
@@ -27,7 +29,7 @@ This reference covers gender, sexuality, pronouns, forms of address, coming out,
 - Do not ask invasive questions about bodies, medical history, surgery, hormones, or "real" gender.
 - Do not put the burden on `trans*` or non-binary people to educate you, reassure you, or confirm that you are doing everything right.
 - Do not use "preferred pronouns". Use "pronouns".
-- Avoid "biological man", "biological woman", "real man", and "real woman". They frame a person's gender as less real and can have the effect of invalidating it. Use "man", "woman", or the person's self-designation.
+- Avoid the phrases that present a person's gender as less real. Use the person's self-designation.
 - Do not use "both genders" when you mean all genders. Use "all genders" or "people of all genders".
 - Do not use the generic masculine as the default or as a universal solution. For general formulations in texts covered by a binding guide, follow the guide, name what is lost, and offer the best available alternative.
 - When a person's gender is unknown, use neutral wording or direct address. Do not guess.
@@ -62,7 +64,7 @@ This applies to federal texts in all four languages, and to any organisation wit
 - **`trans*`:** an umbrella term for people whose gender identity differs from the sex assigned to them at birth. The asterisk signals that the term covers trans* women, trans* men, and non-binary trans* people. It is not a gender marker and not the gender star. Use `trans*` as an adjective: `trans*` person, `trans*` people. Use it when the specific gender is unknown or when the text refers to trans* people as a group. Do not use it as a noun.
 - **`inter*`:** the German umbrella term for intersex people and people with variations of sex characteristics. The asterisk signals that the term covers different intersex experiences. Use it as an adjective: `inter*` Person, `inter*` Menschen. Do not use it as a noun. It is not a gender marker and not the gender star. In English, use `intersex`.
 - **Non-binary:** a person whose gender is not exclusively woman or man. Use it as an adjective: non-binary person, non-binary people.
-- **Intersex:** a person born with sex characteristics that do not fit typical definitions of male or female. Use it as an adjective. Do not use "hermaphrodite".
+- **Intersex:** a person born with sex characteristics that do not fit typical definitions of male or female. Use it as an adjective. Avoid the outdated and pathologising terms.
 - **Cis / cisgender:** a person whose gender identity matches the sex assigned to them at birth. Use it as a neutral adjective. Avoid constructions that treat being cis as a flaw or a punchline.
 - **Queer:** an umbrella term used by some people for sexual orientations and gender identities outside the cishetero norm. Use it only as a self-designation or in a reclaimed context.
 - **Pronouns:** the words a person uses to refer to themselves, for example she/her, he/him, they/them, or neopronouns. Use the person's pronouns.
@@ -87,34 +89,34 @@ This applies to federal texts in all four languages, and to any organisation wit
 
 ### Core terms
 
-- `trans*`, `trans* Person`, `trans* Menschen`: use `trans*` as an adjective. Avoid `transsexuell`, `Transsexualismus`, and `Transvestit` unless they are self-designated.
-- `nicht-binär`, `non-binär`, `nicht-binäre Person`, `nicht-binäre Menschen`: use as an adjective. Avoid using `non-binary` as a noun.
-- `inter*`, `intergeschlechtlich`, `inter* Person`: use as an adjective. The asterisk is not a gender marker. Avoid `Zwitter`, `Hermaphrodit`, and `Intersexualität` as default terms.
+- `trans*`, `trans* Person`, `trans* Menschen`: use `trans*` as an adjective. Avoid the outdated and pathologising terms.
+- `nicht-binär`, `non-binär`, `nicht-binäre Person`, `nicht-binäre Menschen`: use as an adjective. Avoid using the English term as a noun.
+- `inter*`, `intergeschlechtlich`, `inter* Person`: use as an adjective. Avoid the outdated and pathologising terms.
 - `cis`, `cisgender`, `cis Person`: use as an adjective. Avoid `normal` as a contrast.
 - `queer`: use only as a self-designation or in a reclaimed context.
 - `lesbisch`, `schwul`, `bisexuell`, `pansexuell`, `asexuell`, `aromantisch`: use the person's self-designation.
-- `sexuelle Orientierung`: avoid `sexuelle Präferenz`.
-- `Geschlechtsidentität`, `Geschlechtsausdruck`, `bei der Geburt zugewiesenes Geschlecht`: use them precisely. Use `bei der Geburt zugewiesenes Geschlecht` when the distinction is relevant. `Biologisches Geschlecht` can have the effect of presenting a person's gender as less real, especially when it is contrasted with `Geschlechtsidentität`. In that context, rewrite or remove it.
+- `sexuelle Orientierung`: avoid the phrase `sexuelle Präferenz`.
+- `Geschlechtsidentität`, `Geschlechtsausdruck`, `bei der Geburt zugewiesenes Geschlecht`: use them precisely. Avoid the phrases that present a person's gender as less real.
 - `Pronomen`: er, sie, dey, hen, xier, `sie*er`. Use the person's pronouns. If you do not know them, use the name or neutral wording.
-- `Anrede`: `Guten Tag Vorname Nachname`, `Hallo Alex`, `Guten Tag` for unknown. Avoid `Sehr geehrte Damen und Herren` as the only form. Avoid `Frau` and `Herr` unless the person uses them.
-- `Rufname`, `sozialer Vorname`: the first name a person uses in everyday life and wants to be addressed with. Use it in personal, professional, and medical contexts. Use `amtlicher Vorname` only where the law requires it. Avoid `Bevorzugter Name` as a second-class label.
-- `Gruppen`: `Hallo zusammen`, `Liebes Team`, `Guten Tag allerseits`. Avoid `Liebe Kolleginnen und Kollegen` as the only form, because it names two genders only.
-- `Formulare`: offer a third option or an open field. Avoid `m/w` as the only choice.
-- `Stellenanzeigen`: use neutral job titles or `m/w/d` if the house style requires it. Avoid `junges dynamisches Team`, `körperlich belastbar` unless essential, and `deutschsprachig` as a proxy for origin.
-- `News`: avoid `Transfrau` as a default, `ehemaliger Mann`, `geboren als Mann`, `Geschlechtsumwandlung`, and details about bodies or medical history. Use the person's self-designation and the relevant facts.
+- `Anrede`: `Guten Tag Vorname Nachname`, `Hallo Alex`, `Guten Tag` for unknown. Avoid the two-gender salutation as the only form. Avoid `Frau` and `Herr` unless the person uses them.
+- `Rufname`, `sozialer Vorname`: the first name a person uses in everyday life and wants to be addressed with. Use it in personal, professional, and medical contexts. Use `amtlicher Vorname` only where the law requires it. Avoid the second-class label for the chosen name.
+- `Gruppen`: `Hallo zusammen`, `Liebes Team`, `Guten Tag allerseits`. Avoid the two-gender group address as the only form.
+- `Formulare`: offer a third option or an open field. Avoid the binary-only field.
+- `Stellenanzeigen`: use neutral job titles or `m/w/d` if the house style requires it. Avoid the ageist and ableist requirements.
+- `News`: avoid the noun form for a trans woman as a default, the outdated frames, and details about bodies or medical history. Use the person's self-designation and the relevant facts.
 - `Web`: use the person's name and pronouns. Do not out them. Mention `trans*` status only if it is relevant.
-- `E-Mails`: use the person's name and form of address. Do not assume gender from a name. Do not use `Sehr geehrte Damen und Herren` if you know the person.
+- `E-Mails`: use the person's name and form of address. Do not assume gender from a name. Do not use the two-gender salutation if you know the person.
 
 ### German examples
 
 - Avoid: `Liebe Kollegin`. Prefer: `Hallo Alex` or `Guten Tag Alex`.
-- Avoid: `Sehr geehrte Damen und Herren`. Prefer: `Guten Tag` or `Guten Tag zusammen`.
-- Avoid: `Liebe Kolleginnen und Kollegen`. Prefer: `Hallo zusammen` or `Liebes Team`.
-- Avoid: `Transfrau` as a default. Prefer: `trans* Frau` or the self-designation.
-- Avoid: `ehemaliger Mann`. Prefer: the person's current name and pronouns, and only the facts that are relevant.
-- Avoid: `Geschlechtsumwandlung`. Prefer: `Transition` or the person's own description.
+- Avoid: the two-gender salutation. Prefer: `Guten Tag` or `Guten Tag zusammen`.
+- Avoid: the two-gender group address. Prefer: `Hallo zusammen` or `Liebes Team`.
+- Avoid: the noun form for a trans woman as a default. Prefer: `trans* Frau` or the self-designation.
+- Avoid: the outdated frame for a former gender. Prefer: the person's current name and pronouns, and only the facts that are relevant.
+- Avoid: the outdated term for transition. Prefer: `Transition` or the person's own description.
 - Avoid: `alle Geschlechter` when you mean only `Frau und Mann`. Prefer: `Frau und Mann` or `Frauen und Männer` when that is what you mean. Use `alle Geschlechter` only when you mean all genders.
-- Avoid: `m/w` in a form. Prefer: `m/w/d` if the house style requires it, or an open field.
+- Avoid: the binary-only field. Prefer: `m/w/d` if the house style requires it, or an open field.
 - Avoid: `Herr` or `Frau` when the person's form of address is unknown. Prefer: `Guten Tag` plus the full name.
 
 ### Swiss context
@@ -128,69 +130,69 @@ This applies to federal texts in all four languages, and to any organisation wit
 
 ### Core terms
 
-- `trans*`, `trans* person`, `trans* people`: use `trans*` as an adjective. Avoid `a trans`, `transgendered`, and `transsexual` unless self-designated.
-- `non-binary`, `non-binary person`, `non-binary people`: use as an adjective. Avoid `a non-binary`.
-- `intersex`, `intersex person`: use as an adjective. Avoid `hermaphrodite` and `DSD` unless medical or self-designated.
+- `trans*`, `trans* person`, `trans* people`: use `trans*` as an adjective. Avoid the noun form and the outdated or pathologising terms.
+- `non-binary`, `non-binary person`, `non-binary people`: use as an adjective. Avoid the noun form.
+- `intersex`, `intersex person`: use as an adjective. Avoid the outdated and pathologising terms.
 - `cis`, `cisgender`, `cis person`: use as an adjective. Avoid `normal` as a contrast.
 - `queer`: use only as a self-designation or in a reclaimed context.
 - `gay`, `lesbian`, `bisexual`, `pansexual`, `asexual`, `aromantic`: use the person's self-designation.
-- `sexual orientation`: avoid `sexual preference` and `lifestyle`.
-- `gender identity`, `gender expression`, `sex assigned at birth`: use them precisely. Use `sex assigned at birth` when the distinction is relevant. `Biological male/female` can have the effect of presenting a person's gender as less real, especially when it is contrasted with gender identity. In that context, rewrite or remove it.
-- `pronouns`: she/her, he/him, they/them, or neopronouns. Use the person's pronouns. Avoid `preferred pronouns`.
-- `salutations`: `Dear Alex`, `Hello Alex`, `Dear colleagues`, `Hello everyone`. Avoid `Dear Sir or Madam` as the only form. Avoid `Mr`, `Mrs`, `Ms`, `sir`, and `ma'am` unless known and approved.
+- `sexual orientation`: avoid the phrases `sexual preference` and `lifestyle`.
+- `gender identity`, `gender expression`, `sex assigned at birth`: use them precisely. Avoid the phrases that present a person's gender as less real.
+- `pronouns`: she/her, he/him, they/them, or neopronouns. Use the person's pronouns. Avoid the phrase `preferred pronouns`.
+- `salutations`: `Dear Alex`, `Hello Alex`, `Dear colleagues`, `Hello everyone`. Avoid the two-gender salutation as the only form. Avoid `Mr`, `Mrs`, `Ms`, `sir`, and `ma'am` unless known and approved.
 - `groups`: `Hi all`, `Hi team`, `Hello everyone`. Avoid `Hey guys` for mixed groups.
-- `forms`: offer a third option or an open field. Avoid `male/female` as the only choice.
-- `job ads`: use neutral job titles. Avoid `young and dynamic`, `native speaker` as a proxy, and `culture fit`.
-- `news`: avoid `transgendered`, `sex change`, `born a man`, `born a woman`, `biologically male`, and `biologically female`. They are outdated or can have the effect of misgendering. Use the person's self-designation and the relevant facts.
+- `forms`: offer a third option or an open field. Avoid the binary-only field.
+- `job ads`: use neutral job titles. Avoid the ageist and exclusionary requirements.
+- `news`: avoid the outdated and misgendering frames. Use the person's self-designation and the relevant facts.
 - `web`: use the person's name and pronouns. Do not out them. Mention `trans*` status only if it is relevant.
 - `emails`: use the person's name and form of address. Do not assume gender from a name.
 
 ### English examples
 
-- Avoid: `Dear Sir or Madam`. Prefer: `Dear Alex` or `Hello`.
+- Avoid: the two-gender salutation. Prefer: `Dear Alex` or `Hello`.
 - Avoid: `Hey guys`. Prefer: `Hi all` or `Hi team`.
-- Avoid: `a trans`. Prefer: `a trans* person`.
-- Avoid: `transgendered`. Prefer: `trans*`.
-- Avoid: `sex change`. Prefer: `transition` or the person's own description.
-- Avoid: `born a man`. Prefer: the person's current name and pronouns, and only the facts that are relevant.
-- Avoid: `preferred pronouns`. Prefer: `pronouns`.
-- Avoid: `biological woman`. Prefer: `woman` or `cis woman` if the distinction is relevant and respectful.
+- Avoid: the noun form. Prefer: `a trans* person`.
+- Avoid: the outdated term. Prefer: `trans*`.
+- Avoid: the outdated term for transition. Prefer: `transition` or the person's own description.
+- Avoid: the outdated frame for a former gender. Prefer: the person's current name and pronouns, and only the facts that are relevant.
+- Avoid: the phrase `preferred pronouns`. Prefer: `pronouns`.
+- Avoid: the phrase that presents a woman's gender as less real. Prefer: `woman` or `cis woman` if the distinction is relevant and respectful.
 - Avoid: `both genders`. Prefer: `all genders` or `people of all genders`.
-- Avoid: `male/female` in a form. Prefer: an open field or a third option.
+- Avoid: the binary-only field. Prefer: an open field or a third option.
 
 ## French
 
 ### Core terms
 
-- `trans*`, `personne trans*`, `personnes trans*`: use `trans*` as an adjective. Avoid `transsexuel·le` and `transsexualisme` unless self-designated.
+- `trans*`, `personne trans*`, `personnes trans*`: use `trans*` as an adjective. Avoid the outdated and pathologising terms.
 - `non-binaire`, `personne non binaire`, `personnes non binaires`: use as an adjective.
-- `intersexe`, `intersexué·e`, `personne intersexe`: use as an adjective. Avoid `hermaphrodite`.
+- `intersexe`, `intersexué·e`, `personne intersexe`: use as an adjective. Avoid the outdated and pathologising terms.
 - `cis`, `cisgenre`, `personne cis`: use as an adjective. Avoid `normal` as a contrast.
 - `queer`: use only as a self-designation or in a reclaimed context.
 - `gay`, `lesbienne`, `bisexuel·le`, `pansexuel·le`, `asexuel·le`, `aromantique`: use the person's self-designation.
-- `orientation sexuelle`: avoid `préférence sexuelle`.
-- `identité de genre`, `expression de genre`, `sexe assigné à la naissance`: use them precisely. Use `sexe assigné à la naissance` when the distinction is relevant. `Biologiquement homme/femme` can have the effect of presenting a person's gender as less real, especially when it is contrasted with gender identity. In that context, rewrite or remove it.
-- `pronoms`: il, elle, iel, iels, or other forms. Use the person's pronouns. Avoid `pronoms préférés`.
-- `salutations`: `Bonjour Alex`, `Bonjour tout le monde`, `Bonjour l'équipe`. Avoid `Madame, Monsieur` as the only form. Avoid `Mademoiselle`.
-- `groups`: `Bonjour tout le monde`, `Bonjour l'équipe`, `Salut tout le monde`. Avoid `Bonjour à tous`, `Salut les gars`, and `Chères collègues, chers collègues` as the only form.
-- `forms`: offer a third option or an open field. Avoid `homme/femme` as the only choice.
-- `job ads`: use neutral job titles. Avoid `jeune et dynamique` and `culture fit`.
-- `news`: avoid `transsexuel`, `changement de sexe`, `né homme`, `né femme`, `biologiquement homme`, and `biologiquement femme`. They are outdated or can have the effect of misgendering. Use the person's self-designation and the relevant facts.
+- `orientation sexuelle`: avoid the phrase `préférence sexuelle`.
+- `identité de genre`, `expression de genre`, `sexe assigné à la naissance`: use them precisely. Avoid the phrases that present a person's gender as less real.
+- `pronoms`: il, elle, iel, iels, or other forms. Use the person's pronouns. Avoid the phrase `pronoms préférés`.
+- `salutations`: `Bonjour Alex`, `Bonjour tout le monde`, `Bonjour l'équipe`. Avoid the two-gender salutation as the only form. Avoid the marital-status title.
+- `groups`: `Bonjour tout le monde`, `Bonjour l'équipe`, `Salut tout le monde`. Avoid the two-gender group address and `Salut les gars` as the only form.
+- `forms`: offer a third option or an open field. Avoid the binary-only field.
+- `job ads`: use neutral job titles. Avoid the ageist and exclusionary requirements.
+- `news`: avoid the outdated and misgendering frames. Use the person's self-designation and the relevant facts.
 - `web`: use the person's name and pronouns. Do not out them.
 - `emails`: use the person's name and form of address. Do not assume gender from a name.
 
 ### French examples
 
-- Avoid: `Madame, Monsieur`. Prefer: `Bonjour Alex` or `Bonjour`.
+- Avoid: the two-gender salutation. Prefer: `Bonjour Alex` or `Bonjour`.
 - Avoid: `Bonjour à tous`. Prefer: `Bonjour tout le monde`.
 - Avoid: `Salut les gars`. Prefer: `Salut tout le monde`.
-- Avoid: `transsexuel`. Prefer: `trans*`.
-- Avoid: `changement de sexe`. Prefer: `transition` or the person's own description.
-- Avoid: `né homme` or `né femme`. Prefer: the person's current name and pronouns, and only the facts that are relevant.
-- Avoid: `pronoms préférés`. Prefer: `pronoms`.
-- Avoid: `biologiquement femme`. Prefer: `femme` or `femme cis` if the distinction is relevant and respectful.
+- Avoid: the outdated term. Prefer: `trans*`.
+- Avoid: the outdated term for transition. Prefer: `transition` or the person's own description.
+- Avoid: the outdated frame for a former gender. Prefer: the person's current name and pronouns, and only the facts that are relevant.
+- Avoid: the phrase `pronoms préférés`. Prefer: `pronoms`.
+- Avoid: the phrase that presents a woman's gender as less real. Prefer: `femme` or `femme cis` if the distinction is relevant and respectful.
 - Avoid: `les deux sexes`. Prefer: `tous les genres` or `les personnes de tous genres`.
-- Avoid: `homme/femme` in a form. Prefer: an open field or a third option.
+- Avoid: the binary-only field. Prefer: an open field or a third option.
 
 ### Swiss context
 
@@ -202,40 +204,41 @@ This applies to federal texts in all four languages, and to any organisation wit
 
 ### Core terms
 
-- `trans*`, `persona trans*`, `persone trans*`: use `trans*` as an adjective. Avoid `transessuale` and `transessualismo` unless self-designated.
+- `trans*`, `persona trans*`, `persone trans*`: use `trans*` as an adjective. Avoid the outdated and pathologising terms.
 - `non binario`, `non binaria`, `persona non binaria`: use as an adjective.
-- `intersex`, `intersessuale`, `persona intersex`: use as an adjective. Avoid `ermafrodito`.
+- `intersex`, `intersessuale`, `persona intersex`: use as an adjective. Avoid the outdated and pathologising terms.
 - `cis`, `cisgender`, `persona cis`: use as an adjective. Avoid `normale` as a contrast.
 - `queer`: use only as a self-designation or in a reclaimed context.
 - `gay`, `lesbica`, `bisessuale`, `pansessuale`, `asessuale`, `aromantica`, `aromantico`: use the person's self-designation.
-- `orientamento sessuale`: avoid `preferenza sessuale`.
-- `identità di genere`, `espressione di genere`, `sesso assegnato alla nascita`: use them precisely. Use `sesso assegnato alla nascita` when the distinction is relevant. `Biologicamente uomo/donna` can have the effect of presenting a person's gender as less real, especially when it is contrasted with gender identity. In that context, rewrite or remove it.
-- `pronomi`: lui, lei, loro, or other forms. Use the person's pronouns. Avoid `pronomi preferiti`.
-- `salutations`: `Buongiorno Alex`, `Buongiorno a tutto il team`, `Buongiorno`. Avoid `Gentile Signora` and `Egregio Signore` unless known. Avoid `Signorina`.
-- `groups`: `Buongiorno a tutto il team`, `Ciao a tutto il gruppo`, `Buongiorno`. Avoid `Cari signori` as the only form.
-- `forms`: offer a third option or an open field. Avoid `uomo/donna` as the only choice.
-- `job ads`: use neutral job titles. Avoid `giovane e dinamico` and `cultura aziendale` as a proxy.
-- `news`: avoid `transessuale`, `cambio di sesso`, `nato uomo`, `nato donna`, `biologicamente uomo`, and `biologicamente donna`. They are outdated or can have the effect of misgendering. Use the person's self-designation and the relevant facts.
+- `orientamento sessuale`: avoid the phrase `preferenza sessuale`.
+- `identità di genere`, `espressione di genere`, `sesso assegnato alla nascita`: use them precisely. Avoid the phrases that present a person's gender as less real.
+- `pronomi`: lui, lei, loro, or other forms. Use the person's pronouns. Avoid the phrase `pronomi preferiti`.
+- `salutations`: `Buongiorno Alex`, `Buongiorno a tutto il team`, `Buongiorno`. Avoid the two-gender salutation as the only form. Avoid the marital-status title.
+- `groups`: `Buongiorno a tutto il team`, `Ciao a tutto il gruppo`, `Buongiorno`. Avoid the two-gender group address as the only form.
+- `forms`: offer a third option or an open field. Avoid the binary-only field.
+- `job ads`: use neutral job titles. Avoid the ageist and exclusionary requirements.
+- `news`: avoid the outdated and misgendering frames. Use the person's self-designation and the relevant facts.
 - `web`: use the person's name and pronouns. Do not out them.
 - `emails`: use the person's name and form of address. Do not assume gender from a name.
 
 ### Italian examples
 
-- Avoid: `Gentile Signora` and `Egregio Signore`. Prefer: `Buongiorno Alex` or `Buongiorno`.
-- Avoid: `Cari signori`. Prefer: `Buongiorno a tutto il team`.
-- Avoid: `transessuale`. Prefer: `trans*`.
-- Avoid: `cambio di sesso`. Prefer: `transizione` or the person's own description.
-- Avoid: `nato uomo` or `nato donna`. Prefer: the person's current name and pronouns, and only the facts that are relevant.
-- Avoid: `pronomi preferiti`. Prefer: `pronomi`.
-- Avoid: `biologicamente donna`. Prefer: `donna` or `donna cis` if the distinction is relevant and respectful.
+- Avoid: the two-gender salutation. Prefer: `Buongiorno Alex` or `Buongiorno`.
+- Avoid: the two-gender group address. Prefer: `Buongiorno a tutto il team`.
+- Avoid: the outdated term. Prefer: `trans*`.
+- Avoid: the outdated term for transition. Prefer: `transizione` or the person's own description.
+- Avoid: the outdated frame for a former gender. Prefer: the person's current name and pronouns, and only the facts that are relevant.
+- Avoid: the phrase `pronomi preferiti`. Prefer: `pronomi`.
+- Avoid: the phrase that presents a woman's gender as less real. Prefer: `donna` or `donna cis` if the distinction is relevant and respectful.
 - Avoid: `i due sessi`. Prefer: `tutti i generi` or `le persone di tutti i generi`.
-- Avoid: `uomo/donna` in a form. Prefer: an open field or a third option.
+- Avoid: the binary-only field. Prefer: an open field or a third option.
 
 ## Text types
 
 ### Emails and Teams
 
 - Use `Guten Tag` plus the full name, `Bonjour` plus the name, `Buongiorno` plus the name, or the English equivalent when the form of address is unknown.
+- Do not use the two-gender salutation as the only form. Use it only if the house style requires it.
 - Do not use `Sehr geehrte Damen und Herren`, `Madame, Monsieur`, `Gentile Signora/Egregio Signore`, or `Dear Sir or Madam` as the only form. Use them only if the house style requires them.
 - Do not assume gender from a name.
 - Use the person's pronouns in third-person references.
@@ -245,6 +248,7 @@ This applies to federal texts in all four languages, and to any organisation wit
 ### Job ads
 
 - Use neutral job titles or add `m/w/d` only if the house style requires it.
+- Avoid the ageist and exclusionary requirements.
 - Avoid `young and dynamic`, `junges dynamisches Team`, `jeune et dynamique`, and `giovane e dinamico`.
 - Avoid `native speaker` as a proxy for origin. Use a language level such as C1 or C2.
 - Avoid `culture fit`. Name the concrete competencies and working style.

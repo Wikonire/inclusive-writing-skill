@@ -161,7 +161,7 @@ For non-federal texts, the options in this reference remain available. Check the
 ### Trans* and non-binary
 
 - Use `trans*` as an adjective: `personne trans*`, `personnes trans*`.
-- Avoid `transsexuel·le` unless it is the self-designation.
+- Avoid the outdated and pathologising terms unless they are the self-designation.
 - Use `non-binaire` as an adjective: `personne non binaire`.
 - Use `intersexe` or `intersexué·e` as an adjective.
 - Use the person's name and pronouns.
@@ -174,7 +174,7 @@ For non-federal texts, the options in this reference remain available. Check the
 - Avoid `Madame, Monsieur` as the only form in general correspondence. It names two genders only.
 - For very formal speeches, the Bundeskanzlei guide uses traditional formulas such as `Madame la Conseillère fédérale`, `Monsieur l'Abbé`, or `Mesdames, Messieurs`.
 - For less formal or non-nominative correspondence, the guide suggests `Chères personnes présentes`, `Cher public`, `Chères personnes intéressées`, or `Bonjour`.
-- Do not use `Mademoiselle`.
+- Do not use marital-status titles.
 - Do not use `Cher Monsieur` or `Chère Madame` unless the person uses that form.
 - In postal addresses, follow the applicable guidance.
 
@@ -222,21 +222,21 @@ For non-federal texts, the options in this reference remain available. Check the
 Use the terms from `anti-ableist-language.md`. The most important French rules:
 
 - `personne en situation de handicap` is the standard form. Some people prefer `personne handicapée`. Use self-designation.
-- Avoid `les handicapés` as a noun.
-- Avoid `invalide` and `infirme`.
-- Avoid `sourd-muet`. Use `personne sourde` or `personne malentendante`.
-- Avoid `langage des signes`. Use `langue des signes`.
-- Avoid `cloué·e dans un fauteuil roulant`. Use `personne en fauteuil roulant`.
-- Avoid `souffre de`, `atteint de`, and `victime de`. Use `a` or `vit avec`.
-- Avoid `besoins spéciaux`. Use `besoins spécifiques` or `aménagements raisonnables`.
-- Avoid `adapté aux handicapés`. Use `accessible` or `sans obstacle`.
-- Avoid `place handicapée`. Use `place de stationnement réservée aux personnes en situation de handicap`.
-- Avoid `toilettes handicapées`. Use `toilettes accessibles`.
+- Avoid the collective noun.
+- Avoid the outdated legal terms.
+- Avoid the outdated term for deaf people. Use `personne sourde` or `personne malentendante`.
+- Avoid the outdated term for sign language. Use `langue des signes`.
+- Avoid the confinement metaphor. Use `personne en fauteuil roulant`.
+- Avoid the suffering frame. Use `a` or `vit avec`.
+- Avoid the euphemism. Use `besoins spécifiques` or `aménagements raisonnables`.
+- Avoid the outdated label for accessible. Use `accessible` or `sans obstacle`.
+- Avoid the outdated label for a parking space. Use `place de stationnement réservée aux personnes en situation de handicap`.
+- Avoid the outdated label for toilets. Use `toilettes accessibles`.
 - `handicap invisible` is used with care.
-- `personne avec une déficience intellectuelle`, not `handicapé mental`.
-- `personne avec des troubles de santé mentale`, not `malade mental`.
-- `personne de petite taille`, not `nain` or `naine`.
-- `personne avec une trisomie 21`, not `trisomique` as a noun.
+- `personne avec une déficience intellectuelle`, not the outdated terms.
+- `personne avec des troubles de santé mentale`, not the mental-health insult.
+- `personne de petite taille`, not the outdated terms.
+- `personne avec une trisomie 21`, not the noun form.
 
 ## Racism and ethnicity
 
@@ -288,6 +288,7 @@ Use the rules in `accessibility.md`. French-specific points:
 - Use `Bonjour` plus the name when the form of address is unknown.
 - Use `Bonjour Alex` in informal contexts.
 - Do not use `Madame, Monsieur` as the only form.
+- Do not use marital-status titles.
 - Do not use `Mademoiselle`.
 - Do not assume gender from a name.
 - Use the person's pronouns.
@@ -313,7 +314,7 @@ Use the rules in `accessibility.md`. French-specific points:
 ### News
 
 - Use the person's current name and pronouns.
-- Avoid `transsexuel`, `changement de sexe`, `né homme`, `né femme`, `biologiquement homme`, and `biologiquement femme`. They are outdated or can have the effect of misgendering. Use the person's self-designation and the relevant facts.
+- Avoid the outdated and misgendering frames. Use the person's self-designation and the relevant facts.
 - Avoid details about bodies or medical history.
 - Name racism as racism.
 - Avoid alarmist migration metaphors.
@@ -354,7 +355,7 @@ Use the rules in `accessibility.md`. French-specific points:
 ### General examples
 
 - Avoid: `Madame, Monsieur`. Prefer: `Bonjour Alex` or `Bonjour`.
-- Avoid: `Mademoiselle`. Prefer: `Madame` or `Bonjour`.
+- Avoid: the marital-status title. Prefer: `Madame` or `Bonjour`.
 - Avoid: `Bonjour à tous`. Prefer: `Bonjour tout le monde`.
 - Avoid: `Salut les gars`. Prefer: `Salut tout le monde`.
 - Avoid: `Chères collègues, chers collègues`. Prefer: `Bonjour l'équipe`.
@@ -363,11 +364,11 @@ Use the rules in `accessibility.md`. French-specific points:
 - Avoid: `l'Homme` for humanity. Prefer: `les humains` or `l'humanité`.
 - Avoid: `la Femme` as a generic. Prefer: `les femmes`.
 - Avoid: `nom de jeune fille`. Prefer: `nom de famille`.
-- Avoid: `les handicapés`. Prefer: `les personnes en situation de handicap`.
-- Avoid: `cloué dans un fauteuil roulant`. Prefer: `personne en fauteuil roulant`.
-- Avoid: `souffre de`. Prefer: `a` or `vit avec`.
-- Avoid: `sourd-muet`. Prefer: `personne sourde`.
-- Avoid: `besoins spéciaux`. Prefer: `besoins spécifiques` or `aménagements raisonnables`.
+- Avoid: the collective noun. Prefer: `les personnes en situation de handicap`.
+- Avoid: the confinement metaphor. Prefer: `personne en fauteuil roulant`.
+- Avoid: the suffering frame. Prefer: `a` or `vit avec`.
+- Avoid: the outdated term for deaf people. Prefer: `personne sourde`.
+- Avoid: the euphemism. Prefer: `besoins spécifiques` or `aménagements raisonnables`.
 - Avoid: `minorité visible`. Prefer: `groupe racisé`.
 - Avoid: the stigmatising term for undocumented migrants. Prefer: `personne sans statut légal` or `sans-papiers`.
 - Avoid: `intégration`. Prefer: `inclusion` or `participation`.

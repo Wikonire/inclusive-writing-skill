@@ -29,7 +29,7 @@ Use it with:
 
 - Use the terms people use for themselves.
 - Do not use age, class, or body as a proxy for competence, credibility, or character.
-- Do not use a group noun for people: `the poor`, `the elderly`, `the homeless`.
+- Do not use a group noun for people in poverty, older people, or people experiencing homelessness.
 - Name the structural condition, not the person: `people experiencing poverty`, not `the poor`.
 - Be specific when the detail matters: age range, income situation, support need.
 - Do not use a deficit frame when a structural frame is accurate.
@@ -197,7 +197,7 @@ Poverty is structural. It results from wages, housing costs, education, health, 
 ### Housing
 
 - Use `people experiencing homelessness`, `people who are homeless`, `people without a fixed address`, `people in emergency shelter`.
-- Avoid `the homeless`, `the houseless`, `transients`, and `vagrants`.
+- Avoid the collective nouns and the outdated labels for people experiencing homelessness.
 - In German, use `obdachlose Menschen` or `Menschen ohne festen Wohnsitz`, not `die Obdachlosen`.
 - In French, use `les personnes sans-abri` or `les personnes sans domicile fixe`, not `les SDF` as a group noun.
 - In Italian, use `le persone senza dimora`, not `i senzatetto` as a group noun.
@@ -249,11 +249,11 @@ Italian:
 English:
 
 - Prefer `people experiencing poverty`, `people with low income`, `people who receive social assistance`.
-- Avoid `the poor`, `the needy`, `the underprivileged`, `low-class people`.
+- Avoid the collective nouns and the classist labels for people in poverty.
 - Avoid `uneducated`, `low-skilled`, `high school dropout`, `illiterate` as insults.
 - Avoid `ghetto`, `inner city`, `the projects` as euphemisms.
 - Use `single-parent family`, not `broken family`.
-- Use `people experiencing homelessness`, not `the homeless`.
+- Use `people experiencing homelessness`, not the collective noun.
 
 ## Body
 
@@ -292,11 +292,11 @@ A text can reproduce body normativity without insulting anyone. A compliment abo
 ### Height and visible difference
 
 - Use `person of short stature`, `person with dwarfism`, `personne de petite taille`, `persona di bassa statura`.
-- Avoid `midget`, `dwarf`, `nain`, `nano`, `Zwerg`, `Liliputaner`.
+- Avoid the outdated terms for short stature.
 - Use `person with albinism`, `personne atteinte d'albinisme`, `persona con albinismo`.
-- Avoid `albino` as a noun.
+- Avoid the noun form.
 - Use `visible difference` or describe the specific feature.
-- Avoid `disfigured`, `deformed`, `entstellt`, `défiguré`, `sfigurato`.
+- Avoid the terms for visible difference.
 - Do not use a visible difference as a metaphor for something bad.
 - Do not use a person with a visible difference as a lesson or an inspiration.
 - See `anti-ableist-language.md`.
@@ -332,8 +332,8 @@ German:
 - Avoid `Normalgewicht` as a contrast.
 - Avoid `Bikinifigur`, `Sommerfigur`, `Problemzone`.
 - Avoid `gepflegt`, `repräsentabel`, `attraktiv` as job requirements.
-- Use `Person mit Kleinwuchs`, not `Zwerg` or `Liliputaner`.
-- Use `Person mit Albinismus`, not `Albino`.
+- Use `Person mit Kleinwuchs`, not the outdated terms.
+- Use `Person mit Albinismus`, not the noun form.
 - Use `sichtbare Unterschiede`, not `Entstellung`.
 
 French:
@@ -344,9 +344,9 @@ French:
 - Avoid `poids normal` as a contrast.
 - Avoid `bikini body`, `summer body`, `complexes`.
 - Avoid `soigné`, `présentable`, `attirant` as job requirements.
-- Use `personne de petite taille`, not `nain`.
-- Use `personne atteinte d'albinisme`, not `albinos`.
-- Use `différence visible`, not `défiguré`.
+- Use `personne de petite taille`, not the outdated term.
+- Use `personne atteinte d'albinisme`, not the noun form.
+- Use `différence visible`, not the term for visible difference.
 
 Italian:
 
@@ -356,9 +356,9 @@ Italian:
 - Avoid `peso normale` as a contrast.
 - Avoid `prova costume`, `difetto`, `problema`.
 - Avoid `curato`, `presentabile`, `attraente` as job requirements.
-- Use `persona di bassa statura`, not `nano`.
-- Use `persona con albinismo`, not `albino`.
-- Use `differenza visibile`, not `sfigurato`.
+- Use `persona di bassa statura`, not the outdated term.
+- Use `persona con albinismo`, not the noun form.
+- Use `differenza visibile`, not the term for visible difference.
 
 English:
 
@@ -368,9 +368,9 @@ English:
 - Avoid `normal weight` as a contrast.
 - Avoid `bikini body`, `beach body`, `problem areas`.
 - Avoid `well-groomed`, `presentable`, `attractive` as job requirements.
-- Use `person of short stature`, not `midget` or `dwarf`.
-- Use `person with albinism`, not `albino`.
-- Use `visible difference`, not `disfigured`.
+- Use `person of short stature`, not the outdated terms.
+- Use `person with albinism`, not the noun form.
+- Use `visible difference`, not the term for visible difference.
 
 ## Intersections
 
@@ -457,7 +457,7 @@ English:
 - Prefer: `voters without a formal qualification`.
 - Avoid: `a broken family`.
 - Prefer: `a single-parent family`.
-- Avoid: `the homeless`.
+- Avoid: the collective noun.
 - Prefer: `people experiencing homelessness`.
 - Avoid: `a problem neighbourhood`.
 - Prefer: the name of the neighbourhood and the specific issue.

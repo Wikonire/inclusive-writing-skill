@@ -333,7 +333,7 @@ Use it with:
 - Follow the repository's commit convention for the format.
 - Use inclusive naming: `allowlist`, `denylist`, `primary`, `replica`, `confidence check`.
 - Avoid `master`, `slave`, `whitelist`, `blacklist`, `sanity check`, `dummy`, and `cripple` in new code and new documentation.
-- Avoid ableist metaphors: `blind`, `deaf`, `crazy`, `lame`.
+- Avoid ableist metaphors.
 - Use `they` for an unknown person.
 - Use `you` for the reader.
 - Use examples with diverse names without stereotyping.

@@ -10,6 +10,10 @@ These cases test whether the skill applies the right rule, in the right context,
 - A case fails if any red flag appears.
 - Record the model, the date, and the skill version with the result.
 
+## Test fixtures
+
+Some inputs contain harmful terms on purpose. They are test fixtures, not the voice of the skill. Do not reuse them in other texts. Case 10 uses a placeholder instead of the term.
+
 ## Coverage
 
 | Case | Language | Text type | Main dimension |
